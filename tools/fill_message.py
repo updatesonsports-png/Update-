@@ -92,7 +92,9 @@ def sheet_date(wb):
     return f"{int(m.group(1)):02d}/{int(m.group(2)):02d}" if m else None
 
 
-def fmt(v):
+def fmt(v, decimals=False):
+    if isinstance(v, (int, float)) and decimals:
+        return f"{v:.2f}"
     if isinstance(v, float):
         return f"{v:.2f}" if v != int(v) else str(int(v))
     return str(v)
@@ -141,7 +143,7 @@ def fill(xlsx, query):
             continue
         if num < 5000 and loc.upper() != "MCX":
             warn.append(f"{section} {code} = {fmt(val)} looks like only the change/premium")
-        out.append(f"{code}{fmt(val)}")
+        out.append(f"{code}{fmt(val, loc.upper() == 'MCX' and code not in ('GLD', 'SIL'))}")
     return name, "\n".join(out).rstrip(), empty, warn
 
 
