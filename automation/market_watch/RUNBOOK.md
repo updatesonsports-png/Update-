@@ -77,3 +77,5 @@ finished steel, costs, trade, currency) · 11 Verification summary (green/yellow
   otherwise report the last completed session with its date. Never show it as today's price.
 - Units: INR/tonne; volume and open interest in tonnes; HMS 80:20, Mandi Gobindgarh. Do not mix with CFR import prices.
 - Investing.com shows a robot check; do not bypass it. Backup for a cross-check: TradingView `NCDEX-STEELSCRAPF2027`.
+- Social post (trial, on request only): `ncdex_post.py <csv> "<date>" "<time>" "<HEADLINE>"`, 1080x1350. The headline must
+  match the direction of both contracts. Deliver it in this chat with a caption; never publish it.
