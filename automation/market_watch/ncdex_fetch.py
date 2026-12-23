@@ -2,6 +2,7 @@
 """Fetch NCDEX Steel Scrap futures, compare with the previous day, draw the chart.
 
 Usage: python3 automation/market_watch/ncdex_fetch.py            (run from anywhere)
+       add --volume for today's volume so far (TradingView; used in the 3 PM update)
 Writes data/ncdex_steel_scrap_<date>.csv, appends the reading to data/ncdex_intraday.csv,
 prints the comparison and calls ncdex_scrap_chart.py. Stops with an error rather than guess.
 """
@@ -41,6 +42,25 @@ def parse_live(page):
         except ValueError:  # blank cells before the first trade
             continue
     return asof, out
+
+
+def volume_today(exp, day):
+    ist = dt.timezone(dt.timedelta(hours=5, minutes=30))
+    print("\nVolume today so far (TradingView, read as tonnes; 1 lot = 10 t):")
+    for x in exp:
+        d = dt.datetime.strptime(x, "%d-%b-%Y")
+        name = f"{d:%B %Y}"
+        try:
+            u = f"https://www.tradingview.com/symbols/NCDEX-STEELSCRAP{'FGHJKMNQUVXZ'[d.month - 1]}{d.year}/"
+            bar = json.loads(re.search(r'"daily_bar":(\{[^}]*\})', op.open(u, timeout=30).read().decode("utf8", "ignore"))[1])
+            at = lambda k: dt.datetime.fromtimestamp(float(bar[k]), ist)
+            if at("time").date() != day:
+                print(f"  {name}: Latest verified data unavailable. (last bar is {at('time'):%d %b})")
+                continue
+            v = float(bar["volume"])
+            print(f"  {name}: {v:,.0f} t = {v / 10:,.0f} lots, updated {at('data_update_time'):%I:%M %p} IST")
+        except Exception as err:
+            print(f"  {name}: Latest verified data unavailable. ({err})")
 
 
 def main():
@@ -104,6 +124,8 @@ def main():
     log.write_text(old)
     today = [l for l in old.splitlines()[1:] if l.startswith(f"{asof:%Y-%m-%d}")]
     print("\nReadings today:\n" + "\n".join(today))
+    if "--volume" in sys.argv:
+        volume_today(exp, asof.date())
     subprocess.run([sys.executable, str(HERE / "ncdex_scrap_chart.py"), str(out), f"{asof:%d %b %Y, %I:%M %p} IST"], check=True)
 
 

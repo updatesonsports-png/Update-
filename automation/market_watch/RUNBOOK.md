@@ -70,6 +70,9 @@ finished steel, costs, trade, currency) · 11 Verification summary (green/yellow
 - 3:07 PM and 9:07 PM: NCDEX only. Send the chart, the comparison with the previous close, and the change since the
   earlier readings that day. After 9 PM the page may still show the last traded price; call it "last traded price",
   not the official close, unless the script marks the session "final".
+- 3:07 PM only: run with `--volume` and add today's volume so far for each contract and both together, in tonnes and
+  lots (10 t each), with its update time, next to the previous full day's volume. It is provisional and covers part of
+  the session, so do not call it a rise or fall against a full day. Source is TradingView, which states no unit.
 - "NOTE: no new session yet" means no trade yet, a weekend or a holiday. At 10 AM wait a few minutes and retry once;
   otherwise report the last completed session with its date. Never show it as today's price.
 - Units: INR/tonne; volume and open interest in tonnes; HMS 80:20, Mandi Gobindgarh. Do not mix with CFR import prices.
