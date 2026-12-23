@@ -1,0 +1,413 @@
+{
+ "date_iso": "2026-12-23",
+ "date": "23 DEC 2026",
+ "edition": "Wednesday | Updated Edition",
+ "company": "Quick Steel Information Services Pvt. Ltd.",
+ "pages": [
+  {
+   "file": "1_market_watch",
+   "height": 1620,
+   "tag": "Rates as of 13:16 IST",
+   "banner": "plant",
+   "headline": "Iron ore lifts off 4-year low; rupee weakens",
+   "sub": "Oil gives back part of Tuesday’s 3% jump. Mideast tanker attacks keep supply risk high.",
+   "columns": [
+    [
+     {
+      "title": "Crude Oil",
+      "unit": "USD/barrel",
+      "rows": [
+       {
+        "name": "WTI",
+        "sub": "NYMEX Feb 2027",
+        "asof": "13:06 IST, delayed",
+        "cur": "$",
+        "price": 83.06,
+        "prev": 84.31
+       },
+       {
+        "name": "Brent",
+        "sub": "Feb 2027",
+        "asof": "13:06 IST, delayed",
+        "cur": "$",
+        "price": 92.17,
+        "prev": 93.9
+       }
+      ],
+      "why": [
+       "<b>Why:</b> Trump said there are no immediate plans on Iran. API showed US crude stocks up 2.48 mln barrels."
+      ]
+     },
+     {
+      "title": "Imported Scrap",
+      "unit": "HMS 80:20, USD/t CFR",
+      "rows": [
+       {
+        "name": "Turkey, US origin",
+        "sub": "Bulk",
+        "asof": "BigMint, 22 Dec",
+        "text": "$387–390"
+       },
+       {
+        "name": "India, UK origin",
+        "sub": "Offers",
+        "asof": "BigMint, 22 Dec",
+        "text": "$360–365"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "China Futures",
+      "unit": "CNY/tonne",
+      "rows": [
+       {
+        "name": "Iron Ore",
+        "sub": "Dalian May 2027",
+        "asof": "07:45 IST",
+        "price": 626.5,
+        "dp": 1,
+        "pct": 1.21
+       },
+       {
+        "name": "Coking Coal",
+        "sub": "Dalian, early trade",
+        "asof": "Price not verified",
+        "text": "Down about 0.2%",
+        "na": true
+       },
+       {
+        "name": "HRC",
+        "sub": "Shanghai May 2027",
+        "asof": "12:29 IST",
+        "price": 3120,
+        "prev": 3104,
+        "dp": 0
+       },
+       {
+        "name": "Rebar",
+        "sub": "Shanghai May 2027",
+        "asof": "07:44 IST",
+        "price": 2970,
+        "prev": 2942,
+        "dp": 0
+       }
+      ]
+     },
+     {
+      "title": "Currency",
+      "unit": "vs 22 Dec close",
+      "rows": [
+       {
+        "name": "USD/INR",
+        "sub": "Rupee weaker",
+        "asof": "13:16 IST",
+        "cur": "₹",
+        "price": 92.8475,
+        "prev": 92.79,
+        "dp": 4
+       },
+       {
+        "name": "EUR/INR",
+        "sub": "Rupee firmer",
+        "asof": "13:16 IST",
+        "cur": "₹",
+        "price": 99.1518,
+        "prev": 99.249,
+        "dp": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "QUICKSTEEL WATCH",
+   "watch": [
+    "<b>Scrap import cost up about ₹21/tonne</b> today from the rupee alone ($362.50 × ₹0.0575). Excludes duty, tax and bank charges.",
+    "Weaker rupee lifts the landed cost of coking coal and scrap for Indian mills.",
+    "China’s mills may restock before Lunar New Year, but port stocks are still rising.",
+    "Watch today: US EIA oil stocks and the Strait of Hormuz."
+   ],
+   "footer": "<b>Sources:</b> Yahoo Finance, TradingView, Business Recorder, SMM, BigMint, PTI, Investing.com. Change is against the previous settlement or close. Dalian % is as reported by Business Recorder."
+  },
+  {
+   "file": "2_scrap_and_steel",
+   "height": 1920,
+   "tag": "Scrap and Steel Update",
+   "banner": "scrap",
+   "headline": "Turkish scrap, rebar and China billet slip",
+   "sub": "Year-end cash pressure and weak construction demand are pulling Turkish prices lower.",
+   "columns": [
+    [
+     {
+      "title": "Turkey Scrap",
+      "unit": "USD/t CFR",
+      "rows": [
+       {
+        "name": "HMS 80:20, US origin",
+        "sub": "Physical, bulk",
+        "asof": "BigMint, 22 Dec",
+        "text": "$387–390"
+       },
+       {
+        "name": "HMS 80:20, EU origin",
+        "sub": "Mill bids",
+        "asof": "BigMint, 22 Dec",
+        "text": "About $375"
+       }
+      ]
+     },
+     {
+      "title": "LME Scrap Futures",
+      "unit": "USD/t, last trade",
+      "rows": [
+       {
+        "name": "January 2027",
+        "sub": "CFR Turkey",
+        "asof": "22 Dec, 21:04 IST",
+        "text": "$385.00"
+       },
+       {
+        "name": "February 2027",
+        "sub": "CFR Turkey",
+        "asof": "22 Dec, 21:03 IST",
+        "text": "$384.00"
+       },
+       {
+        "name": "March 2027",
+        "sub": "CFR Turkey",
+        "asof": "23 Dec, 02:15 IST",
+        "text": "$386.00"
+       }
+      ]
+     },
+     {
+      "title": "Steel Exports",
+      "unit": "USD/t FOB",
+      "rows": [
+       {
+        "name": "China Billet",
+        "sub": "Offers, Bayuquan",
+        "asof": "SMM, 22 Dec",
+        "text": "$440–445"
+       },
+       {
+        "name": "China HRC",
+        "sub": "Q235B, Bayuquan",
+        "asof": "SMM, 21 Dec",
+        "text": "$470"
+       },
+       {
+        "name": "Turkey Rebar",
+        "sub": "Offer; was $600 on 18 Dec",
+        "asof": "SMM, 22 Dec",
+        "cur": "$",
+        "price": 595,
+        "prev": 600,
+        "dp": 0
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "India Scrap",
+      "unit": "USD/t CFR",
+      "rows": [
+       {
+        "name": "Shredded",
+        "sub": "Offers",
+        "asof": "BigMint, 22 Dec",
+        "text": "$385–388"
+       },
+       {
+        "name": "HMS 80:20, UK",
+        "sub": "Offers",
+        "asof": "BigMint, 22 Dec",
+        "text": "$360–365"
+       }
+      ]
+     },
+     {
+      "title": "Bangladesh Scrap",
+      "unit": "CFR Chattogram",
+      "rows": [
+       {
+        "name": "Shredded, UK",
+        "sub": "Offers",
+        "asof": "BigMint, 22 Dec",
+        "text": "$410–415"
+       },
+       {
+        "name": "HMS 80:20",
+        "sub": "Offers",
+        "asof": "BigMint, 22 Dec",
+        "text": "About $375"
+       }
+      ]
+     },
+     {
+      "title": "Hard Coking Coal",
+      "unit": "USD/t FOB",
+      "rows": [
+       {
+        "name": "Australia, spot",
+        "sub": "November average",
+        "asof": "Australian govt, Dec",
+        "text": "$256"
+       }
+      ]
+     },
+     {
+      "title": "Global Steel, Nov",
+      "unit": "year on year",
+      "rows": [
+       {
+        "name": "World",
+        "sub": "137.6 mln tonnes",
+        "text": "",
+        "pct": -2.4
+       },
+       {
+        "name": "China",
+        "sub": "67.9 mln tonnes",
+        "text": "",
+        "pct": -2.9
+       },
+       {
+        "name": "India",
+        "sub": "14.4 mln tonnes",
+        "text": "",
+        "pct": 5.0
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "WHAT IT MEANS FOR INDIA",
+   "watch": [
+    "India’s steel output grew 5% in November while world output fell 2.4%.",
+    "Cheaper Chinese billet may add to export competition for Indian mills.",
+    "India plans 20–25 mln tonnes of new steel capacity every year from 2027.",
+    "Weak Turkish buying may leave more scrap for South Asia, but a weaker rupee offsets part of any price relief."
+   ],
+   "footer": "<b>Sources:</b> BigMint, SMM, LME via TradingView, worldsteel, SteelOrbis, Australian DISR. Offers and bids are not confirmed deals. Physical scrap and LME futures are separate markets."
+  },
+  {
+   "file": "3_metals_and_currency",
+   "height": 1620,
+   "tag": "Metals and Currency",
+   "banner": "metals",
+   "headline": "MCX silver falls 1.7%, gold down 0.5%",
+   "sub": "A strong dollar and higher US yields hit bullion on Tuesday. Prices are steadier today.",
+   "columns": [
+    [
+     {
+      "title": "International Spot",
+      "unit": "USD/troy oz",
+      "rows": [
+       {
+        "name": "Spot Gold",
+        "sub": "Little changed",
+        "asof": "23 Dec, 06:54 IST",
+        "cur": "$",
+        "price": 3600.33
+       },
+       {
+        "name": "Spot Silver",
+        "sub": "vs 22 Dec New York close",
+        "asof": "23 Dec, 12:42 IST",
+        "cur": "$",
+        "price": 41.16,
+        "prev": 41.46
+       }
+      ]
+     },
+     {
+      "title": "COMEX Futures",
+      "unit": "USD/troy oz",
+      "rows": [
+       {
+        "name": "Gold",
+        "sub": "February 2027",
+        "asof": "13:06 IST, delayed",
+        "cur": "$",
+        "price": 3616.0,
+        "prev": 3607.3
+       },
+       {
+        "name": "Silver",
+        "sub": "March 2027",
+        "asof": "13:06 IST, delayed",
+        "cur": "$",
+        "price": 41.45,
+        "prev": 41.345
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "MCX Futures",
+      "unit": "22 Dec close",
+      "rows": [
+       {
+        "name": "Gold",
+        "sub": "Feb 2027, 10 grams",
+        "asof": "vs 21 Dec close",
+        "cur": "₹",
+        "price": 123942,
+        "prev": 124587,
+        "indian": true
+       },
+       {
+        "name": "Silver",
+        "sub": "Mar 2027, 1 kg",
+        "asof": "vs 21 Dec close",
+        "cur": "₹",
+        "price": 146260,
+        "prev": 148818,
+        "indian": true
+       }
+      ],
+      "why": [
+       "<b>Today:</b> silver was ₹1,46,102 at 12:32 IST, down ₹158 from Tuesday’s close."
+      ]
+     },
+     {
+      "title": "Currency",
+      "unit": "vs 22 Dec close",
+      "rows": [
+       {
+        "name": "USD/INR",
+        "sub": "Rupee weaker",
+        "asof": "13:16 IST",
+        "cur": "₹",
+        "price": 92.8475,
+        "prev": 92.79,
+        "dp": 4
+       },
+       {
+        "name": "EUR/INR",
+        "sub": "Rupee firmer",
+        "asof": "13:16 IST",
+        "cur": "₹",
+        "price": 99.1518,
+        "prev": 99.249,
+        "dp": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "WHY MARKETS MOVED",
+   "watch": [
+    "<b>US rates:</b> traders expect the Federal Reserve to keep rates high or raise them. That supports the dollar and weighs on gold and silver.",
+    "<b>Rupee:</b> closed at 92.79 on Tuesday, down 39 paise, its fifth straight fall. It opened at 92.91 today.",
+    "<b>Oil:</b> attacks on tankers and Saudi energy sites raise India’s import bill and demand for dollars.",
+    "<b>Watch today:</b> the US EIA oil stocks report. US inflation data is also awaited."
+   ],
+   "footer": "<b>Sources:</b> TradingView, Yahoo Finance, Kitco, Business Recorder, PTI, CNBC-TV18, Investing.com, Deccan Chronicle, Zee Business. MCX closes are worked out from press reports and checked against TradingView."
+  }
+ ]
+}
