@@ -56,3 +56,9 @@ finished steel, costs, trade, currency) · 11 Verification summary (green/yellow
 - Dalian % is measured against the previous settlement, not the close.
 - Banners: put real photos at `banners/plant.png`, `scrap.png`, `metals.png` (1080x170 or larger, same
   shape) and the renderer uses them in place of the drawn ones.
+
+## NCDEX Steel Scrap futures (on request)
+- Source: www.ncdex.com, symbol STEELSCRAP, HMS 80:20 Mandi Gobindgarh, INR/t. Live: `/market-watch/live_quotes`. Daily history: POST
+  `/futureprices/get_data` with the page's token and cookies, `instr_name=FUTCOM`, expiry written as `20-Jan-2027`. Spot: POST `/spotprices/price_graph`.
+- Volume and open interest are in tonnes. Investing.com shows a robot check; do not bypass it.
+- Chart: `python3 automation/market_watch/ncdex_scrap_chart.py <csv> "<time> IST"`.
