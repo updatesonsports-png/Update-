@@ -1,6 +1,6 @@
 # Quicksteel Daily Market Watch: runbook
 
-Runs every day at 6:00 AM IST and on "update today's report/image", "update latest rates",
+Runs every day at 10:00 AM IST (changed from 6:00 AM at the user's request, 23 Dec 2026) and on "update today's report/image", "update latest rates",
 "refresh market data" or "create updated Quicksteel creative". The user's master prompt of
 23 Dec 2026 governs; this file condenses it and records what works in practice.
 
@@ -57,8 +57,20 @@ finished steel, costs, trade, currency) · 11 Verification summary (green/yellow
 - Banners: put real photos at `banners/plant.png`, `scrap.png`, `metals.png` (1080x170 or larger, same
   shape) and the renderer uses them in place of the drawn ones.
 
-## NCDEX Steel Scrap futures (on request)
-- Source: www.ncdex.com, symbol STEELSCRAP, HMS 80:20 Mandi Gobindgarh, INR/t. Live: `/market-watch/live_quotes`. Daily history: POST
-  `/futureprices/get_data` with the page's token and cookies, `instr_name=FUTCOM`, expiry written as `20-Jan-2027`. Spot: POST `/spotprices/price_graph`.
-- Volume and open interest are in tonnes. Investing.com shows a robot check; do not bypass it.
-- Chart: `python3 automation/market_watch/ncdex_scrap_chart.py <csv> "<time> IST"`.
+## NCDEX Steel Scrap futures (three times a day)
+- Times: 10:00 AM with the daily report, then short updates at 3:07 PM and 9:07 PM IST, Monday to Friday.
+  Trading hours are Monday to Friday, 10:00 AM to 9:00 PM (NCDEX contract specification).
+- Run `python3 automation/market_watch/ncdex_fetch.py`. It reads NCDEX, takes the two nearest unexpired contracts,
+  compares with the previous day, writes the CSV, logs the reading in `data/ncdex_intraday.csv` and draws the chart.
+- 10 AM report: run it last, at 10:10 AM IST or later, so the first trades exist. Add an "NCDEX Steel Scrap" table to
+  section 4: price now, previous close, difference in INR and %, today's open/high/low, previous day's range,
+  volume and open interest. Say in one line how the market moved. Send the chart as a fourth image.
+- The whole 10 AM report also compares every other rate with the previous day's comparable price and opens with a
+  "Change from previous day" table: item, previous, now, difference, %. No comparable price: say so, never estimate.
+- 3:07 PM and 9:07 PM: NCDEX only. Send the chart, the comparison with the previous close, and the change since the
+  earlier readings that day. After 9 PM the page may still show the last traded price; call it "last traded price",
+  not the official close, unless the script marks the session "final".
+- "NOTE: no new session yet" means no trade yet, a weekend or a holiday. At 10 AM wait a few minutes and retry once;
+  otherwise report the last completed session with its date. Never show it as today's price.
+- Units: INR/tonne; volume and open interest in tonnes; HMS 80:20, Mandi Gobindgarh. Do not mix with CFR import prices.
+- Investing.com shows a robot check; do not bypass it. Backup for a cross-check: TradingView `NCDEX-STEELSCRAPF2027`.
