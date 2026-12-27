@@ -1,0 +1,415 @@
+{
+ "date_iso": "2026-12-27",
+ "date": "27 DEC 2026",
+ "edition": "Sunday | Morning Edition",
+ "company": "Quick Steel Information Services Pvt. Ltd.",
+ "pages": [
+  {
+   "file": "1_market_watch",
+   "height": 1620,
+   "tag": "Weekly change",
+   "banner": "plant",
+   "headline": "NCDEX scrap and iron ore gain in the week",
+   "sub": "Markets are closed on Sunday. Week’s change is from 18 December to the last session.",
+   "columns": [
+    [
+     {
+      "title": "Crude Oil",
+      "unit": "24 Dec settlement",
+      "rows": [
+       {
+        "name": "WTI, $/barrel",
+        "sub": "NYMEX Feb 2027",
+        "asof": "vs 18 Dec settlement",
+        "cur": "$",
+        "price": 80.93,
+        "prev": 80.69
+       },
+       {
+        "name": "Brent, $/barrel",
+        "sub": "Feb 2027",
+        "asof": "vs 18 Dec settlement",
+        "cur": "$",
+        "price": 90.8,
+        "prev": 90.02
+       }
+      ]
+     },
+     {
+      "title": "Iron Ore",
+      "unit": "CNY/t",
+      "rows": [
+       {
+        "name": "Dalian futures",
+        "sub": "May 2027, vs 18 Dec close",
+        "asof": "25 Dec close, SMM",
+        "price": 625.5,
+        "prev": 624.0,
+        "dp": 1
+       }
+      ]
+     },
+     {
+      "title": "Shanghai Steel",
+      "unit": "CNY/t, vs settlement",
+      "rows": [
+       {
+        "name": "HRC",
+        "sub": "May 2027, day’s change",
+        "asof": "25 Dec, 20:30 IST",
+        "price": 3127,
+        "prev": 3115,
+        "dp": 0
+       },
+       {
+        "name": "Rebar",
+        "sub": "May 2027, day’s change",
+        "asof": "25 Dec, 20:30 IST",
+        "price": 2978,
+        "prev": 2965,
+        "dp": 0
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "NCDEX Steel Scrap",
+      "unit": "INR/t",
+      "rows": [
+       {
+        "name": "January 2027",
+        "sub": "vs 18 Dec close",
+        "asof": "24 Dec close",
+        "cur": "₹",
+        "price": 38300,
+        "prev": 37650,
+        "indian": true
+       },
+       {
+        "name": "February 2027",
+        "sub": "vs 18 Dec close",
+        "asof": "24 Dec close",
+        "cur": "₹",
+        "price": 38210,
+        "prev": 37560,
+        "indian": true
+       }
+      ]
+     },
+     {
+      "title": "Imported Scrap",
+      "unit": "USD/t CFR",
+      "rows": [
+       {
+        "name": "Turkey, US origin",
+        "sub": "HMS 80:20, vs last week",
+        "asof": "BigMint, 24 Dec",
+        "cur": "$",
+        "price": 387,
+        "prev": 390,
+        "dp": 0
+       }
+      ]
+     },
+     {
+      "title": "Currency",
+      "unit": "week’s change",
+      "rows": [
+       {
+        "name": "USD/INR",
+        "sub": "Rupee weaker, vs 18 Dec",
+        "asof": "24 Dec, 15:30 IST",
+        "cur": "₹",
+        "price": 92.92,
+        "prev": 92.31,
+        "dp": 2
+       },
+       {
+        "name": "EUR/INR",
+        "sub": "Rupee weaker, vs 18 Dec",
+        "asof": "24 Dec, 15:30 IST",
+        "cur": "₹",
+        "price": 99.2771,
+        "prev": 98.9604,
+        "dp": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "QUICKSTEEL WATCH",
+   "watch": [
+    "<b>Scrap import cost up about ₹252/tonne this week</b> from the rupee alone ($412.50 × ₹0.61). Excludes duty, tax and bank charges.",
+    "Hot metal output in China is at a nine-month low, while port iron ore stocks are rising.",
+    "Oil supply risk remains high as tanker incidents near Hormuz continue.",
+    "NCDEX, MCX and the rupee market reopen on Monday, 28 December."
+   ],
+   "footer": "<b>Sources:</b> Yahoo Finance, SMM, Reuters, TradingView, NCDEX, BigMint. Shanghai previous levels are worked out from TradingView’s change figures."
+  },
+  {
+   "file": "2_scrap_and_steel",
+   "height": 1920,
+   "tag": "Scrap and Steel Update",
+   "banner": "scrap",
+   "headline": "Indian scrap, billet and sponge iron rise",
+   "sub": "Buyers bought only for immediate needs. Imported scrap buying may wait until January (BigMint).",
+   "columns": [
+    [
+     {
+      "title": "India Domestic",
+      "unit": "INR/t, BigMint",
+      "rows": [
+       {
+        "name": "Scrap, end-cutting",
+        "sub": "Mandi, delivered, vs 23 Dec",
+        "asof": "24 Dec index",
+        "cur": "₹",
+        "price": 41100,
+        "prev": 41000,
+        "indian": true
+       },
+       {
+        "name": "Sponge iron",
+        "sub": "Mandi, delivered, vs 23 Dec",
+        "asof": "24 Dec",
+        "cur": "₹",
+        "price": 35200,
+        "prev": 35000,
+        "indian": true
+       },
+       {
+        "name": "Billet",
+        "sub": "Raipur, ex-works, vs 23 Dec",
+        "asof": "24 Dec index",
+        "cur": "₹",
+        "price": 43850,
+        "prev": 43600,
+        "indian": true
+       }
+      ]
+     },
+     {
+      "title": "NCDEX Steel Scrap",
+      "unit": "INR/t, week’s change",
+      "rows": [
+       {
+        "name": "January 2027",
+        "sub": "vs 18 Dec close",
+        "asof": "24 Dec close",
+        "cur": "₹",
+        "price": 38300,
+        "prev": 37650,
+        "indian": true
+       },
+       {
+        "name": "February 2027",
+        "sub": "vs 18 Dec close",
+        "asof": "24 Dec close",
+        "cur": "₹",
+        "price": 38210,
+        "prev": 37560,
+        "indian": true
+       },
+       {
+        "name": "Spot",
+        "sub": "Mandi Gobindgarh",
+        "asof": "24 Dec, vs 18 Dec",
+        "cur": "₹",
+        "price": 38000,
+        "prev": 37300,
+        "indian": true
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "India Scrap",
+      "unit": "USD/t CFR Nhava Sheva",
+      "rows": [
+       {
+        "name": "UK shredded, offers",
+        "sub": "Weekly report",
+        "asof": "BigMint, 26 Dec",
+        "text": "$410–415"
+       },
+       {
+        "name": "UK shredded, bids",
+        "sub": "Weekly report",
+        "asof": "BigMint, 26 Dec",
+        "text": "$385–395"
+       }
+      ]
+     },
+     {
+      "title": "Turkey, Bangladesh",
+      "unit": "USD/t CFR",
+      "rows": [
+       {
+        "name": "Turkey, US origin",
+        "sub": "HMS 80:20, weekly report",
+        "asof": "BigMint, 26 Dec",
+        "text": "$386–389"
+       },
+       {
+        "name": "Turkey, EU origin",
+        "sub": "HMS 80:20, weekly report",
+        "asof": "BigMint, 26 Dec",
+        "text": "About $380"
+       },
+       {
+        "name": "Bangladesh",
+        "sub": "UK shredded, offers",
+        "asof": "BigMint, 26 Dec",
+        "text": "$410–415"
+       }
+      ]
+     },
+     {
+      "title": "Steel Exports",
+      "unit": "USD/t FOB",
+      "rows": [
+       {
+        "name": "China Billet",
+        "sub": "Bayuquan",
+        "asof": "SMM, 25 Dec",
+        "text": "$437–443"
+       },
+       {
+        "name": "China HRC",
+        "sub": "Transaction prices",
+        "asof": "SMM, 25 Dec",
+        "text": "$471–476"
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "WHAT IT MEANS FOR INDIA",
+   "watch": [
+    "Mumbai HRC fell ₹100 in the week to ₹62,800/t (BigMint).",
+    "Billet rose ₹200–1,000/t across Indian markets in the week (BigMint).",
+    "Imported scrap offers are $15–30/t above bids, so deals are few.",
+    "Low-priced Chinese billet is adding pressure in export markets (BigMint)."
+   ],
+   "footer": "<b>Sources:</b> BigMint, NCDEX, SMM. Offers and bids are not confirmed deals. BigMint’s end-cutting scrap and NCDEX’s HMS 80:20 are different grades and should not be compared."
+  },
+  {
+   "file": "3_metals_and_currency",
+   "height": 1620,
+   "tag": "Metals and Currency",
+   "banner": "metals",
+   "headline": "Gold and silver end the week lower",
+   "sub": "COMEX prices rose on Thursday but not enough to recover the week’s losses.",
+   "columns": [
+    [
+     {
+      "title": "COMEX Futures",
+      "unit": "vs 18 Dec",
+      "rows": [
+       {
+        "name": "Gold, $/oz",
+        "sub": "February 2027",
+        "asof": "24 Dec session",
+        "cur": "$",
+        "price": 3646.7,
+        "prev": 3677.9
+       },
+       {
+        "name": "Silver, $/oz",
+        "sub": "March 2027",
+        "asof": "24 Dec session",
+        "cur": "$",
+        "price": 42.753,
+        "prev": 43.139,
+        "dp": 3
+       }
+      ]
+     },
+     {
+      "title": "International Spot",
+      "unit": "USD/troy oz",
+      "rows": [
+       {
+        "name": "Spot Gold",
+        "sub": "Last price, 24 Dec",
+        "asof": "vs 23 Dec New York close",
+        "cur": "$",
+        "price": 3636.1,
+        "prev": 3624.9
+       },
+       {
+        "name": "Spot Silver",
+        "sub": "Last price, 24 Dec",
+        "asof": "vs 23 Dec New York close",
+        "cur": "$",
+        "price": 42.5,
+        "prev": 41.982,
+        "dp": 3
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "MCX Futures",
+      "unit": "vs 23 Dec close",
+      "rows": [
+       {
+        "name": "Gold",
+        "sub": "Feb 2027, 10 grams",
+        "asof": "24 Dec close",
+        "cur": "₹",
+        "price": 125400,
+        "prev": 124272,
+        "indian": true
+       },
+       {
+        "name": "Silver",
+        "sub": "Mar 2027, 1 kg",
+        "asof": "24 Dec close",
+        "cur": "₹",
+        "price": 150210,
+        "prev": 147671,
+        "indian": true
+       }
+      ]
+     },
+     {
+      "title": "Currency",
+      "unit": "week’s change",
+      "rows": [
+       {
+        "name": "USD/INR",
+        "sub": "Rupee weaker, vs 18 Dec",
+        "asof": "24 Dec, 15:30 IST",
+        "cur": "₹",
+        "price": 92.92,
+        "prev": 92.31,
+        "dp": 2
+       },
+       {
+        "name": "EUR/INR",
+        "sub": "Rupee weaker, vs 18 Dec",
+        "asof": "24 Dec, 15:30 IST",
+        "cur": "₹",
+        "price": 99.2771,
+        "prev": 98.9604,
+        "dp": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "WHY MARKETS MOVED",
+   "watch": [
+    "<b>Dollar:</b> the US dollar index fell 0.45% in the week, its first weekly fall in nine weeks.",
+    "<b>US rates:</b> traders see an 85% chance of a rate rise in January. That usually weighs on gold.",
+    "<b>Rupee:</b> its sharpest weekly fall since mid-September (Reuters).",
+    "<b>Coming week:</b> China’s factory survey and US Federal Reserve minutes are due."
+   ],
+   "footer": "<b>Sources:</b> Yahoo Finance, Kitco, TradingView, SMM, Reuters, Angel One (MCX previous close). USD/INR and EUR/INR compare Yahoo Finance prices at 15:30 IST on both days."
+  }
+ ]
+}
