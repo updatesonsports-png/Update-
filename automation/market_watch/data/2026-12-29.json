@@ -1,0 +1,423 @@
+{
+ "date_iso": "2026-12-29",
+ "date": "29 DEC 2026",
+ "edition": "Tuesday | Morning Edition",
+ "company": "Quick Steel Information Services Pvt. Ltd.",
+ "pages": [
+  {
+   "file": "1_market_watch",
+   "height": 1620,
+   "tag": "Rates as of 10:09 IST",
+   "banner": "plant",
+   "headline": "NCDEX scrap and oil rise; rupee weaker",
+   "sub": "Chinese steel and iron ore futures are lower. Gold and silver have recovered.",
+   "columns": [
+    [
+     {
+      "title": "Crude Oil",
+      "unit": "vs 28 Dec settlement",
+      "rows": [
+       {
+        "name": "WTI, $/barrel",
+        "sub": "NYMEX Feb 2027",
+        "asof": "29 Dec, 09:57 IST, delayed",
+        "cur": "$",
+        "price": 80.97,
+        "prev": 79.89
+       },
+       {
+        "name": "Brent, $/barrel",
+        "sub": "Feb 2027",
+        "asof": "29 Dec, 08:42 IST, delayed",
+        "cur": "$",
+        "price": 91.18,
+        "prev": 90.15
+       }
+      ]
+     },
+     {
+      "title": "Iron Ore",
+      "unit": "futures",
+      "rows": [
+       {
+        "name": "SGX, USD/t",
+        "sub": "Jan 2027, vs last settlement",
+        "asof": "28 Dec, 23:18 IST",
+        "cur": "$",
+        "price": 85.25,
+        "prev": 85.55
+       },
+       {
+        "name": "Dalian, CNY/t",
+        "sub": "May 2027, vs 25 Dec close",
+        "asof": "28 Dec close, SMM",
+        "price": 622.0,
+        "prev": 625.5,
+        "dp": 1
+       }
+      ]
+     },
+     {
+      "title": "Shanghai Steel",
+      "unit": "CNY/t, vs settlement",
+      "rows": [
+       {
+        "name": "Rebar",
+        "sub": "May 2027",
+        "asof": "29 Dec, 08:59 IST",
+        "price": 2949,
+        "prev": 2972,
+        "dp": 0
+       },
+       {
+        "name": "HRC",
+        "sub": "May 2027",
+        "asof": "28 Dec, evening session",
+        "price": 3093,
+        "prev": 3120,
+        "dp": 0
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "NCDEX Steel Scrap",
+      "unit": "INR/t, HMS 80:20",
+      "rows": [
+       {
+        "name": "January 2027",
+        "sub": "vs 28 Dec close",
+        "asof": "29 Dec, 10:09 IST",
+        "cur": "₹",
+        "price": 38670,
+        "prev": 38600,
+        "indian": true
+       },
+       {
+        "name": "February 2027",
+        "sub": "vs 28 Dec close",
+        "asof": "29 Dec, 10:09 IST",
+        "cur": "₹",
+        "price": 38750,
+        "prev": 38450,
+        "indian": true
+       }
+      ]
+     },
+     {
+      "title": "Currency",
+      "unit": "vs 28 Dec",
+      "rows": [
+       {
+        "name": "USD/INR",
+        "sub": "Rupee weaker, vs close",
+        "asof": "29 Dec, 10:07 IST",
+        "cur": "₹",
+        "price": 93.69,
+        "prev": 93.51,
+        "dp": 4
+       },
+       {
+        "name": "EUR/INR",
+        "sub": "Nearly flat, vs 15:30 rate",
+        "asof": "29 Dec, 10:07 IST",
+        "cur": "₹",
+        "price": 99.9298,
+        "prev": 99.9368,
+        "dp": 4
+       }
+      ]
+     },
+     {
+      "title": "Raipur, India",
+      "unit": "INR/t, BigMint",
+      "rows": [
+       {
+        "name": "Billet",
+        "sub": "Ex-works, vs last index",
+        "asof": "28 Dec index",
+        "cur": "₹",
+        "price": 44000,
+        "prev": 44350,
+        "indian": true
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "QUICKSTEEL WATCH",
+   "watch": [
+    "<b>Scrap import cost up about ₹74/tonne</b> from the rupee alone ($412.50 × ₹0.18). Excludes duty, tax and bank charges.",
+    "The rupee lost 50 paise on Monday to close at 93.51 (provisional).",
+    "Two oil tankers caught fire near the Strait of Hormuz on 28 December, Iranian media reported.",
+    "London reopens today, so LME scrap trading resumes."
+   ],
+   "footer": "<b>Sources:</b> Yahoo Finance, TradingView, SMM, NCDEX, PTI, BigMint. SGX and Shanghai previous levels, and the HRC price, are worked out from TradingView’s change figures."
+  },
+  {
+   "file": "2_scrap_and_steel",
+   "height": 1920,
+   "tag": "Scrap and Steel Update",
+   "banner": "scrap",
+   "headline": "NCDEX scrap up; Raipur billet falls ₹350",
+   "sub": "No new imported scrap prices today. The latest published levels are shown with their dates.",
+   "columns": [
+    [
+     {
+      "title": "NCDEX Steel Scrap",
+      "unit": "INR/t, HMS 80:20",
+      "rows": [
+       {
+        "name": "January 2027",
+        "sub": "vs 28 Dec close",
+        "asof": "29 Dec, 10:09 IST",
+        "cur": "₹",
+        "price": 38670,
+        "prev": 38600,
+        "indian": true
+       },
+       {
+        "name": "February 2027",
+        "sub": "vs 28 Dec close",
+        "asof": "29 Dec, 10:09 IST",
+        "cur": "₹",
+        "price": 38750,
+        "prev": 38450,
+        "indian": true
+       },
+       {
+        "name": "Spot",
+        "sub": "Mandi Gobindgarh, vs 24 Dec",
+        "asof": "NCDEX, 28 Dec",
+        "cur": "₹",
+        "price": 38300,
+        "prev": 38000,
+        "indian": true
+       }
+      ]
+     },
+     {
+      "title": "India Domestic",
+      "unit": "INR/t, BigMint",
+      "rows": [
+       {
+        "name": "Billet",
+        "sub": "Raipur, ex-works, day change",
+        "asof": "28 Dec index",
+        "cur": "₹",
+        "price": 44000,
+        "prev": 44350,
+        "indian": true
+       },
+       {
+        "name": "Sponge iron",
+        "sub": "Raipur, day change",
+        "asof": "28 Dec",
+        "cur": "₹",
+        "price": 29800,
+        "prev": 29850,
+        "indian": true
+       },
+       {
+        "name": "Scrap, HMS 80:20",
+        "sub": "Alang, ex-yard, day change",
+        "asof": "28 Dec report",
+        "cur": "₹",
+        "price": 38500,
+        "prev": 38200,
+        "indian": true
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "India Scrap",
+      "unit": "USD/t CFR Nhava Sheva",
+      "rows": [
+       {
+        "name": "UK shredded, offers",
+        "sub": "Weekly report",
+        "asof": "BigMint, 26 Dec",
+        "text": "$410–415"
+       },
+       {
+        "name": "UK shredded, bids",
+        "sub": "Weekly report",
+        "asof": "BigMint, 26 Dec",
+        "text": "$385–395"
+       }
+      ]
+     },
+     {
+      "title": "Turkey, Bangladesh",
+      "unit": "USD/t CFR",
+      "rows": [
+       {
+        "name": "Turkey, US origin",
+        "sub": "HMS 80:20, weekly report",
+        "asof": "BigMint, 26 Dec",
+        "text": "$386–389"
+       },
+       {
+        "name": "Turkey, EU origin",
+        "sub": "HMS 80:20, weekly report",
+        "asof": "BigMint, 26 Dec",
+        "text": "About $380"
+       },
+       {
+        "name": "Bangladesh",
+        "sub": "UK shredded, offers",
+        "asof": "BigMint, 26 Dec",
+        "text": "$410–415"
+       }
+      ]
+     },
+     {
+      "title": "China Exports",
+      "unit": "USD/t FOB, steady",
+      "rows": [
+       {
+        "name": "Billet",
+        "sub": "Bayuquan",
+        "asof": "SMM, 28 Dec",
+        "text": "$439"
+       },
+       {
+        "name": "HRC",
+        "sub": "Transaction prices",
+        "asof": "SMM, 28 Dec",
+        "text": "$471–476"
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "WHAT IT MEANS FOR INDIA",
+   "watch": [
+    "Scrap is rising while Raipur billet is falling, which squeezes furnace margins.",
+    "A weaker rupee makes imported scrap dearer and supports domestic scrap.",
+    "KFIL has shut its Hiriyur plant in Karnataka for five months of repairs. The company makes pig iron and castings.",
+    "Chinese steelmakers made a combined loss in November, official data show."
+   ],
+   "footer": "<b>Sources:</b> NCDEX, BigMint, SMM, SteelOrbis. Offers and bids are not confirmed deals. BigMint previous levels are worked out from its stated daily changes."
+  },
+  {
+   "file": "3_metals_and_currency",
+   "height": 1620,
+   "tag": "Metals and Currency",
+   "banner": "metals",
+   "headline": "Gold and silver recover; rupee slips again",
+   "sub": "Metals are higher this morning after Monday’s fall. MCX prices shown are from Monday.",
+   "columns": [
+    [
+     {
+      "title": "International Spot",
+      "unit": "USD/troy oz",
+      "rows": [
+       {
+        "name": "Spot Gold",
+        "sub": "vs last New York close",
+        "asof": "29 Dec, 10:07 IST",
+        "cur": "$",
+        "price": 3608.1,
+        "prev": 3592.9
+       },
+       {
+        "name": "Spot Silver",
+        "sub": "vs last New York close",
+        "asof": "29 Dec, 10:07 IST",
+        "cur": "$",
+        "price": 42.358,
+        "prev": 41.784,
+        "dp": 3
+       }
+      ]
+     },
+     {
+      "title": "COMEX Futures",
+      "unit": "vs 28 Dec settlement",
+      "rows": [
+       {
+        "name": "Gold, $/oz",
+        "sub": "February 2027",
+        "asof": "29 Dec, 09:57 IST, delayed",
+        "cur": "$",
+        "price": 3623.0,
+        "prev": 3603.1
+       },
+       {
+        "name": "Silver, $/oz",
+        "sub": "March 2027",
+        "asof": "29 Dec, 09:57 IST, delayed",
+        "cur": "$",
+        "price": 42.63,
+        "prev": 41.894,
+        "dp": 3
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "title": "MCX, Monday",
+      "unit": "vs 24 Dec close",
+      "rows": [
+       {
+        "name": "Gold",
+        "sub": "Feb 2027, 10 grams",
+        "asof": "28 Dec, 17:50 IST",
+        "cur": "₹",
+        "price": 124828,
+        "prev": 125344,
+        "indian": true
+       },
+       {
+        "name": "Silver",
+        "sub": "Mar 2027, 1 kg",
+        "asof": "28 Dec, 22:11 IST",
+        "cur": "₹",
+        "price": 148538,
+        "prev": 150138,
+        "indian": true
+       }
+      ]
+     },
+     {
+      "title": "Currency",
+      "unit": "vs 28 Dec",
+      "rows": [
+       {
+        "name": "USD/INR",
+        "sub": "Rupee weaker, vs close",
+        "asof": "29 Dec, 10:07 IST",
+        "cur": "₹",
+        "price": 93.69,
+        "prev": 93.51,
+        "dp": 4
+       },
+       {
+        "name": "EUR/INR",
+        "sub": "Nearly flat, vs 15:30 rate",
+        "asof": "29 Dec, 10:07 IST",
+        "cur": "₹",
+        "price": 99.9298,
+        "prev": 99.9368,
+        "dp": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "watch_title": "WHY MARKETS MOVED",
+   "watch": [
+    "<b>Dollar:</b> the US dollar index rose 0.44% on Monday as markets expected US rate rises.",
+    "<b>Rupee:</b> a strong dollar, dearer oil and Middle East tension pulled it down on Monday.",
+    "<b>MCX:</b> today’s prices and Monday’s official closes were not available by the cut-off.",
+    "<b>Gold:</b> no confirmed reason was found for this morning’s recovery."
+   ],
+   "footer": "<b>Sources:</b> Kitco, Yahoo Finance, TradingView (MCX last trades), PTI, SMM. USD/INR is compared with the PTI provisional close. EUR/INR is compared with Yahoo Finance at 15:30 IST on 28 December."
+  }
+ ]
+}
