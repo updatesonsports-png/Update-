@@ -92,6 +92,21 @@ def sheet_date(wb):
     return f"{int(m.group(1)):02d}/{int(m.group(2)):02d}" if m else None
 
 
+def mcx_second_silver(wb):
+    """Today's rate from the second SILVER row of the MCX tab.
+
+    The TEXT MSG sheet links SIL to the first Silver row, but GLD comes from
+    the second block of MCX rows; the user chose the second Silver row too.
+    """
+    seen = 0
+    for r in wb["MCX"].iter_rows(min_row=2, values_only=True):
+        if str(r[2] or "").strip().upper() == "SILVER":
+            seen += 1
+            if seen == 2:
+                return r[3]
+    return None
+
+
 def fmt(v, decimals=False):
     if isinstance(v, (int, float)) and decimals:
         return f"{v:.2f}"
@@ -129,6 +144,8 @@ def fill(xlsx, query):
             continue
         loc, prod, val = rows[k]
         k += 1
+        if loc.upper() == "MCX" and norm(code) == "sil":
+            val = mcx_second_silver(wb)
         if norm(prod) != norm(code):
             warn.append(f"{section} {code}: sheet row is '{loc} {prod}', check the order")
         num = val if isinstance(val, (int, float)) else None
