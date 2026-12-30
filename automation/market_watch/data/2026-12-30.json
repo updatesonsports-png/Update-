@@ -130,16 +130,16 @@
       ]
      },
      {
-      "title": "Raipur, India",
-      "unit": "INR/t, BigMint",
+      "title": "India Domestic",
+      "unit": "INR/t, SMM",
       "rows": [
        {
         "name": "Billet",
-        "sub": "Ex-works, vs 28 Dec index",
-        "asof": "29 Dec index",
+        "sub": "Delivered Mandi, day change",
+        "asof": "29 Dec",
         "cur": "₹",
-        "price": 44000,
-        "prev": 44000,
+        "price": 46800,
+        "prev": 46800,
         "indian": true
        }
       ]
@@ -148,20 +148,20 @@
    ],
    "watch_title": "QUICKSTEEL WATCH",
    "watch": [
-    "<b>Scrap import cost up about ₹32/tonne</b> from the rupee alone ($412.50 × ₹0.0775). Excludes duty, tax and bank charges.",
+    "<b>Scrap import cost up about ₹32/tonne</b> from the rupee alone ($417.50 × ₹0.0775; scrap price of 16 Dec). Excludes duty, tax and bank charges.",
     "Oil fell on Tuesday as a stronger dollar outweighed tanker attacks near Hormuz.",
     "Dalian iron ore fell as investors avoided risk after the US strike on Cuba (SMM).",
     "Thailand has approved a 50% export duty on iron and steel scrap for one year."
    ],
-   "footer": "<b>Sources:</b> Yahoo Finance, TradingView, SMM, NCDEX, PTI, BigMint, SteelOrbis. SGX and Shanghai previous levels are worked out from TradingView’s change figures."
+   "footer": "<b>Sources:</b> Yahoo Finance, TradingView, SMM, NCDEX, PTI, SteelOrbis. SGX and Shanghai previous levels are worked out from TradingView’s change figures."
   },
   {
    "file": "2_scrap_and_steel",
    "height": 1920,
    "tag": "Scrap and Steel Update",
    "banner": "scrap",
-   "headline": "Scrap futures steady; Raipur billet flat",
-   "sub": "No new India import offers today. The latest published levels are shown with their dates.",
+   "headline": "Scrap futures steady; Mandi billet flat",
+   "sub": "No current India or Bangladesh import scrap price was found.",
    "columns": [
     [
      {
@@ -199,15 +199,15 @@
      },
      {
       "title": "India Domestic",
-      "unit": "INR/t, BigMint",
+      "unit": "INR/t, SMM",
       "rows": [
        {
         "name": "Billet",
-        "sub": "Raipur, ex-works, day change",
-        "asof": "29 Dec index",
+        "sub": "Delivered Mandi, day change",
+        "asof": "29 Dec",
         "cur": "₹",
-        "price": 44000,
-        "prev": 44000,
+        "price": 46800,
+        "prev": 46800,
         "indian": true
        },
        {
@@ -215,17 +215,8 @@
         "sub": "Raipur, ex-works, day change",
         "asof": "29 Dec",
         "cur": "₹",
-        "price": 29700,
-        "prev": 29800,
-        "indian": true
-       },
-       {
-        "name": "Scrap, end-cutting",
-        "sub": "Mandi, delivered, day change",
-        "asof": "28 Dec index",
-        "cur": "₹",
-        "price": 41600,
-        "prev": 41750,
+        "price": 29800,
+        "prev": 29900,
         "indian": true
        }
       ]
@@ -247,26 +238,26 @@
     ],
     [
      {
-      "title": "India, Bangladesh",
-      "unit": "USD/t CFR",
+      "title": "India Rebar",
+      "unit": "INR/t, ex-works, SMM",
       "rows": [
        {
-        "name": "India, offers",
-        "sub": "UK shredded, Nhava Sheva",
-        "asof": "BigMint, 26 Dec",
-        "text": "$410–415"
+        "name": "Raipur",
+        "sub": "Day change",
+        "asof": "29 Dec",
+        "cur": "₹",
+        "price": 50700,
+        "prev": 50700,
+        "indian": true
        },
        {
-        "name": "India, bids",
-        "sub": "UK shredded, Nhava Sheva",
-        "asof": "BigMint, 26 Dec",
-        "text": "$385–395"
-       },
-       {
-        "name": "Bangladesh, offers",
-        "sub": "UK shredded",
-        "asof": "BigMint, 26 Dec",
-        "text": "$410–415"
+        "name": "Mumbai",
+        "sub": "Day change",
+        "asof": "29 Dec",
+        "cur": "₹",
+        "price": 52600,
+        "prev": 52600,
+        "indian": true
        }
       ]
      },
@@ -313,12 +304,12 @@
    ],
    "watch_title": "WHAT IT MEANS FOR INDIA",
    "watch": [
-    "Mandi spot scrap rose ₹300 on Tuesday and is now above both futures contracts.",
-    "Raipur sponge iron fell ₹100 while billet held, giving some relief on furnace costs.",
+    "NCDEX spot scrap at Mandi rose ₹300 on Tuesday and is now above both futures contracts.",
+    "Raipur sponge iron fell ₹100 while Mandi billet held, giving some relief on furnace costs.",
     "Turkish import scrap prices were still falling at Christmas, SteelOrbis reports.",
     "Thailand’s scrap export duty may reduce scrap supply to Asian buyers."
    ],
-   "footer": "<b>Sources:</b> NCDEX, LME via TradingView, BigMint, SteelOrbis, SMM. Offers and bids are not confirmed deals. Some BigMint and LME previous levels are worked out from stated changes."
+   "footer": "<b>Sources:</b> NCDEX, LME via TradingView, SteelOrbis, SMM. SMM lists HMS 80:20 at Mandi at ₹37,600, below the NCDEX spot. Some SMM and LME previous levels are worked out from stated changes."
   },
   {
    "file": "3_metals_and_currency",

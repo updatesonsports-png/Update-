@@ -28,6 +28,10 @@ Runs every day at 10:00 AM IST (changed from 6:00 AM at the user's request, 23 D
 - Gold and silver: spot (USD/oz) and MCX (gold per 10 g, silver per kg).
 
 ## Rules that must not slip
+- **Never use BigMint (or SteelMint) as a source** (user, 30 Dec 2026). This overrides any mention of it in the master
+  prompt or in older reports. Add it to `blocked_domains` in searches, and do not take its prices from other sites that
+  quote it. Use instead: SMM daily "India Domestic" report (Mandi billet, Raipur sponge iron and rebar, Mandi HMS 80:20),
+  SteelOrbis for India, Bangladesh and Turkey scrap, NCDEX for Mandi spot. No other source: "Latest verified data unavailable."
 - Same contract, grade, origin, terms and unit for every comparison; check rollover.
 - Verify by a dated primary source or two independent sources. Two copies of one agency story count once.
 - A price seen only in a search excerpt is YELLOW, and the report says so. Conflicts are RED and explained.
@@ -48,7 +52,7 @@ finished steel, costs, trade, currency) · 11 Verification summary (green/yellow
 - Readable by curl: Yahoo Finance chart API (`CLG27.NYM`, `BZG27.NYM`, `GCG27.CMX`, `SIH27.CMX`, `INR=X`,
   `EURINR=X`; roll the month codes), TradingView symbol pages (`daily_bar` plus `data_update_time`), SMM
   (news.metal.com), SteelOrbis free news, mining.com, Kitco news, Upstox, worldsteel. Use `--compressed`.
-- Refuse automated reading (403): BigMint, LME, MCX, Investing.com, Business Recorder. Do not work around
+- Refuse automated reading (403): LME, MCX, Investing.com, Business Recorder. Do not work around
   this; use WebSearch excerpts and label them.
 - TradingView's `change` field can belong to a different snapshot from `daily_bar`; do not pair them blindly.
   Yahoo's `BZ=F` jumps to the next contract: always use the dated contract symbol.
