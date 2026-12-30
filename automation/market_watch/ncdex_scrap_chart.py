@@ -73,7 +73,9 @@ def main():
         cls, a, sg = ("up", "▲", "+") if d > 0 else ("dn", "▼", "−") if d < 0 else ("", "■", "")
         st = "".join(f"<div><b>{v}</b>{k}</div>" for k, v in [("Open", inr(f(L, "open"))), ("High", inr(f(L, "high"))), ("Low", inr(f(L, "low"))),
             ("Previous close", inr(prev)), (f"Open interest, {day(fin['date'])}", inr(f(fin, "open_interest_t")) + " t")])
-        return f'''<section><div class="h"><h2>{c}</h2><div class="p">₹{inr(last)}<i>/tonne</i></div>
+        # A contract with no trade yet while another is live must not look like today's price.
+        stale = "" if rs[-1]["status"] == "live" or not any(r["status"] == "live" for r in rows) else f' <span style="font-size:.6em;color:#D71920">{day(rs[-1]["date"])} close, no trade yet today</span>'
+        return f'''<section><div class="h"><h2>{c}{stale}</h2><div class="p">₹{inr(last)}<i>/tonne</i></div>
     <div class="c {cls}">{a} {sg}{inr(d)} ({sg}{abs(d)/prev*100:.2f}%)</div></div>
     <svg viewBox="0 0 {W} {vb+32}" width="{W}">{"".join(s)}</svg><div class="st">{st}</div></section>'''
 
