@@ -35,9 +35,11 @@ def main():
     x = lambda i: 40 + i * 900 / (len(v) - 1)
     y = lambda p: 150 - (p - lo) / (hi - lo) * 100
     pts = " ".join(f"{x(i):.1f},{y(p):.1f}" for i, p in enumerate(v))
+    # First label: above the point, or to its right when the line rises and would cross it.
+    lx, ly = (x(0) + 30, y(v[0]) + 12) if v[1] > v[0] else (x(0) - 10, y(v[0]) - 34)
     svg = f'''<svg viewBox="0 0 1000 196" width="1000"><polyline points="{pts}" fill="none" stroke="#071B35" stroke-width="5" stroke-linejoin="round"/>
 <circle cx="{x(0):.1f}" cy="{y(v[0]):.1f}" r="7" fill="#071B35"/><circle cx="{x(len(v)-1):.1f}" cy="{y(v[-1]):.1f}" r="10" fill="#FFC400" stroke="#071B35" stroke-width="4"/>
-<text x="{x(0)-10:.1f}" y="{y(v[0])-34:.1f}">₹{inr(v[0])}</text><text x="{x(len(v)-1)+10:.1f}" y="{y(v[-1])-20:.1f}" text-anchor="end">₹{inr(v[-1])}</text>
+<text x="{lx:.1f}" y="{ly:.1f}">₹{inr(v[0])}</text><text x="{x(len(v)-1)+10:.1f}" y="{y(v[-1])-20:.1f}" text-anchor="end">₹{inr(v[-1])}</text>
 <text class="d" x="{x(0)-10:.1f}" y="190">{d8(rs[0]["date"])}</text><text class="d" x="{x(len(v)-1)+10:.1f}" y="190" text-anchor="end">{d8(rs[-1]["date"])}{" (live)" if live else ""}</text></svg>'''
     s = [r for r in rs if r["spot"]][-1]
     page = f'''<meta charset="utf-8"><style>{face}*{{box-sizing:border-box;margin:0}}body{{width:1080px;height:1350px;font:500 26px B;color:#071B35;background:#fff;display:flex;flex-direction:column}}
